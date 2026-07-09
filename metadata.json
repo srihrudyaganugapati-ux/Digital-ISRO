@@ -1,0 +1,6 @@
+{
+  "name": "ISRO History and Mission Archive",
+  "description": "An interactive digital museum of the Indian Space Research Organisation (ISRO) showcasing its rich history, scientists, launch vehicles, satellites, centres, live news, and educational quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
